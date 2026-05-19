@@ -1,0 +1,16 @@
+# Minimal reproducible dependencies for this repository
+numpy
+matplotlib
+terminaltables
+timm==0.3.2
+opencv-python
+
+# Core deep learning stack (choose versions compatible with your CUDA)
+torch
+torchvision
+
+# MMSeg dependencies
+mmcv-full
+
+# Install local codebase in editable mode:
+# pip install -e /home/runner/work/chat/chat/AISOA-SSformer/code
